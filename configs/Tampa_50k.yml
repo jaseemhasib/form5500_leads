@@ -1,0 +1,51 @@
+run_id: Tampa-2024-200-500-50k-ape
+
+filters:
+  plan_year: 2024
+  location:
+    msa: Tampa
+    radius_miles: 50
+  emp_min: 200
+  emp_max: 500
+  assets_per_employee_min: 50000
+  limit: 5000
+
+output:
+  directory: output/city_reports
+  companies_file: tampa_50k_ape.csv
+  include_contacts: false
+  columns:
+    - source: sponsor_name
+      label: company_name
+    - source: website_url
+      label: website
+    - source: linkedin_company_url
+      label: linkedin_company
+    - source: linkedin_people_search_url
+      label: linkedin_people
+    - source: generic_emails
+      label: emails
+    - source: phones
+      label: phones
+    - source: address_full
+      label: address
+    - source: city
+      label: city
+    - source: state
+      label: state
+    - source: zip
+      label: zip
+    - source: distance_miles
+      label: distance_miles
+    - source: company_plan_assets
+      label: assets
+    - source: employee_proxy_count
+      label: employees
+    - source: plan_assets_per_employee
+      label: avg_assets_per_employee
+    - source: naics_code
+      label: naics_code
+    - source: naics_title
+      label: naics_title
+    - source: source_links
+      label: form5500_links

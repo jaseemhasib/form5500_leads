@@ -1,0 +1,35 @@
+run_id: san-diego-naics-test
+
+filters:
+  latest_year: true
+  location:
+    city: San Diego
+    state: CA
+  naics: ["5415", "541611"]
+  emp_min: 50
+  emp_max: 500
+  assets_per_employee_min: 25000
+  limit: 500
+
+output:
+  directory: output/runs/san-diego-naics-test
+  companies_file: companies.csv
+  contacts_file: contacts.csv
+  include_contacts: true
+  columns:
+    - source: sponsor_name
+      label: company_name
+    - source: website_url
+      label: website
+    - source: address_full
+      label: address
+    - source: company_plan_assets
+      label: assets
+    - source: employee_proxy_count
+      label: employees
+    - source: plan_assets_per_employee
+      label: avg_assets_per_employee
+    - source: naics_code
+      label: naics_code
+    - source: naics_title
+      label: naics_title

@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Form 5500 Leads</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --surface-color: #1e293b;
+            --surface-color-light: #334155;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent-primary: #3b82f6;
+            --accent-hover: #2563eb;
+            --border-color: #334155;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --danger-color: #ef4444;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.5;
+        }
+
+        header {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 0;
+            background: linear-gradient(to right, #60a5fa, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p.subtitle {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Forms */
+        .filter-container {
+            background-color: var(--surface-color);
+            border-radius: 12px;
+            padding: 1.5rem;
+            border: 1px solid var(--border-color);
+            margin-bottom: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        input, select {
+            background-color: var(--bg-color);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+        }
+
+        select[multiple] {
+            height: 100px;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-primary);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            margin-top: 1.5rem;
+            width: 100%;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--accent-hover);
+            transform: translateY(-1px);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-secondary);
+            border: 1px solid var(--border-color);
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--text-primary);
+            color: var(--text-primary);
+        }
+        
+        .btn-secondary.active {
+            background-color: var(--accent-primary);
+            border-color: var(--accent-primary);
+            color: white;
+        }
+
+        /* Error Toast */
+        #error-toast {
+            display: none;
+            background-color: rgba(239, 68, 68, 0.1);
+            color: #fca5a5;
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        /* Table */
+        .table-container {
+            background-color: var(--surface-color);
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            overflow-x: auto;
+            border: 1px solid var(--border-color);
+            width: 100%;
+        }
+
+        table {
+            width: 100%;
+            min-width: 1400px;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th {
+            background-color: rgba(15, 23, 42, 0.4);
+            color: var(--text-secondary);
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        td {
+            padding: 1rem;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9rem;
+            color: var(--text-primary);
+        }
+
+        tr:hover td {
+            background-color: rgba(59, 130, 246, 0.05);
+        }
+
+        .sponsor-name { font-weight: 600; color: #e2e8f0; }
+        .numeric { text-align: right; font-variant-numeric: tabular-nums; }
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.25rem 0.5rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 500;
+            background-color: rgba(59, 130, 246, 0.1);
+            color: #60a5fa;
+        }
+
+        .action-cell {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .btn-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.4rem 0.75rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+            cursor: pointer;
+        }
+
+        .btn-google {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #f8fafc;
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-linkedin {
+            background-color: rgba(10, 102, 194, 0.15);
+            color: #60a5fa;
+            border-color: rgba(10, 102, 194, 0.3);
+        }
+
+        .btn-enrich {
+            background-color: transparent;
+            border: 1px dashed var(--text-secondary);
+            color: var(--text-secondary);
+        }
+
+        .btn-enrich:hover {
+            border-color: var(--accent-primary);
+            color: var(--accent-primary);
+        }
+        
+        .btn-enriched-success {
+            background-color: rgba(16, 185, 129, 0.1);
+            color: var(--success-color);
+            border-color: var(--success-color);
+        }
+
+        /* Loading Spinner */
+        .loader-container {
+            display: none;
+            justify-content: center;
+            padding: 3rem;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+            color: var(--text-secondary);
+        }
+        
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid rgba(59, 130, 246, 0.2);
+            border-top-color: var(--accent-primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+        .reports-panel {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+        }
+
+        .reports-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding: 1rem 1.25rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .reports-header h2 {
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        .reports-list {
+            display: flex;
+            gap: 0.5rem;
+            overflow-x: auto;
+            padding: 0.75rem 1.25rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .report-chip {
+            flex: 0 0 auto;
+            border: 1px solid var(--border-color);
+            background: transparent;
+            color: var(--text-secondary);
+            border-radius: 6px;
+            padding: 0.45rem 0.7rem;
+            font-size: 0.8rem;
+            cursor: pointer;
+            max-width: 280px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .report-chip:hover,
+        .report-chip.active {
+            border-color: var(--accent-primary);
+            color: var(--text-primary);
+            background: rgba(59, 130, 246, 0.12);
+        }
+
+        .report-viewer {
+            display: none;
+            padding: 1.25rem;
+            max-height: 72vh;
+            overflow: auto;
+            background: rgba(15, 23, 42, 0.42);
+        }
+
+        .report-viewer h1,
+        .report-viewer h2,
+        .report-viewer h3 {
+            color: var(--text-primary);
+            margin: 1rem 0 0.5rem;
+        }
+
+        .report-viewer h1 {
+            font-size: 1.35rem;
+            margin-top: 0;
+        }
+
+        .report-viewer h2 {
+            font-size: 1.05rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1rem;
+        }
+
+        .report-viewer p,
+        .report-viewer li {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .report-viewer table {
+            width: 100%;
+            min-width: 760px;
+            border-collapse: collapse;
+            margin: 0.75rem 0 1rem;
+            font-size: 0.82rem;
+        }
+
+        .report-viewer th,
+        .report-viewer td {
+            border: 1px solid var(--border-color);
+            padding: 0.45rem 0.6rem;
+            vertical-align: top;
+        }
+
+        .report-viewer th {
+            color: var(--text-primary);
+            background: rgba(51, 65, 85, 0.65);
+        }
+
+        .report-path {
+            color: var(--text-secondary);
+            font-size: 0.78rem;
+        }
+
+        .report-file-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .report-file-link {
+            color: #bfdbfe;
+            border: 1px solid rgba(96, 165, 250, 0.35);
+            background: rgba(59, 130, 246, 0.12);
+            border-radius: 6px;
+            padding: 0.45rem 0.65rem;
+            font-size: 0.8rem;
+            text-decoration: none;
+        }
+
+        .report-file-link:hover {
+            border-color: rgba(191, 219, 254, 0.8);
+            color: #eff6ff;
+        }
+
+        .csv-preview {
+            margin-top: 1.25rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1rem;
+        }
+
+        .csv-preview h3 {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .csv-preview h3 span {
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        .csv-table-wrap {
+            overflow: auto;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+        }
+
+        .csv-preview table {
+            margin: 0;
+        }
+
+        .csv-preview td {
+            max-width: 320px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Employer Discovery</h1>
+        <p class="subtitle">Find local companies looking to hire</p>
+    </header>
+
+    <div id="error-toast"></div>
+
+    <section class="reports-panel">
+        <div class="reports-header">
+            <div>
+                <h2>Reports</h2>
+                <div class="report-path" id="report_path">Choose a report to preview.</div>
+            </div>
+            <button type="button" class="btn-secondary" id="btn_refresh_reports">Refresh</button>
+        </div>
+        <div class="reports-list" id="reports_list">
+            <span class="report-path">Loading reports...</span>
+        </div>
+        <div class="report-viewer" id="report_viewer"></div>
+    </section>
+
+    <div class="filter-container" style="display: flex; flex-direction: row; gap: 3rem; align-items: flex-start; flex-wrap: wrap;">
+        
+        <!-- Column 1: Geography & Action -->
+        <div style="display: flex; flex-direction: column; gap: 2rem; flex: 1 1 250px; min-width: 250px;">
+            <div class="form-group">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <label for="state_select">Target States (Max 3)</label>
+                    <button type="button" id="btn_all_states" class="btn-secondary">ALL USA</button>
+                </div>
+                <select id="state_select" multiple style="height: 180px;">
+                    <!-- Populated via API -->
+                </select>
+            </div>
+            
+            <div class="form-group" style="margin-top: auto;">
+                <button id="btn_search" class="btn-primary" style="margin-top: 0; padding: 1rem;">Generate Leads</button>
+            </div>
+        </div>
+
+        <!-- Column 2: Core Plan Details -->
+        <div style="display: flex; flex-direction: column; gap: 2.5rem; flex: 1 1 200px; min-width: 200px;">
+            <div class="form-group">
+                <label for="plan_year">Plan Year</label>
+                <select id="plan_year" style="width: 100%;">
+                    <!-- Populated via API -->
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Employees (Participants)</label>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div style="display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem;">
+                        <span style="font-size: 0.85rem; color: var(--text-secondary); font-weight: 500; min-width: 35px;">Min:</span>
+                        <input type="text" id="min_emp" placeholder="Optional" value="" autocomplete="off" style="width: 120px; box-sizing: border-box;">
+                    </div>
+                    <div style="display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem;">
+                        <span style="font-size: 0.85rem; color: var(--text-secondary); font-weight: 500; min-width: 35px;">Max:</span>
+                        <input type="text" id="max_emp" placeholder="Optional" value="" autocomplete="off" style="width: 120px; box-sizing: border-box;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Column 3: Financials & Growth -->
+        <div style="display: flex; flex-direction: column; gap: 2.5rem; flex: 1 1 300px; min-width: 300px;">
+            <div class="form-group">
+                <label>Employee Growth (%)</label>
+                <div style="display: flex; align-items: center; gap: 0.5rem; margin-top: 0.25rem; flex-wrap: wrap;">
+                    <select id="emp_growth_op" style="width: 140px; font-size: 0.85rem; padding: 0.6rem 0.5rem;">
+                        <option value="">No Filter</option>
+                        <option value="above">Above</option>
+                        <option value="below">Below</option>
+                        <option value="between">Between</option>
+                    </select>
+                    <input type="text" id="emp_growth_val1" placeholder="%" value="" autocomplete="off" style="width: 80px; display: none;">
+                    <span id="emp_growth_and" style="display: none; color: var(--text-secondary); font-size: 0.85rem; font-weight: 500;">and</span>
+                    <input type="text" id="emp_growth_val2" placeholder="%" value="" autocomplete="off" style="width: 80px; display: none;">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>EOY Assets ($M)</label>
+                <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                    <div style="display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem;">
+                        <span style="font-size: 0.85rem; color: var(--text-secondary); font-weight: 500; min-width: 35px;">Min:</span>
+                        <input type="text" id="min_assets" placeholder="Optional" value="" autocomplete="off" style="width: 120px; box-sizing: border-box;">
+                    </div>
+                    <div style="display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem;">
+                        <span style="font-size: 0.85rem; color: var(--text-secondary); font-weight: 500; min-width: 35px;">Max:</span>
+                        <input type="text" id="max_assets" placeholder="Optional" value="" autocomplete="off" style="width: 120px; box-sizing: border-box;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="loader-container" id="main_loader">
+        <div class="spinner"></div>
+        <div>Querying Form 5500 Database...</div>
+    </div>
+
+    <div class="table-container" id="table_container" style="display: none;">
+        <table>
+            <thead>
+                <tr>
+                    <th>EIN</th>
+                    <th>Sponsor Name</th>
+                    <th>Plan Name</th>
+                    <th class="numeric">Participants</th>
+                    <th class="numeric">Emp Growth %</th>
+                    <th class="numeric">EOY Assets</th>
+                    <th class="numeric">Avg Asset/Partcp</th>
+                    <th class="numeric">Asset Grwth %</th>
+                    <th class="numeric">Loan Pct %</th>
+                    <th>Career Page / Website</th>
+                    <th>LinkedIn Page</th>
+                </tr>
+            </thead>
+            <tbody id="results_tbody">
+                <!-- Results go here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        let isAllStates = false;
+        let currentRows = [];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            fetchFilters();
+            fetchReports();
+            
+            // Limit select multiple to 3
+            const stateSelect = document.getElementById('state_select');
+            stateSelect.addEventListener('change', function() {
+                if (this.selectedOptions.length > 3) {
+                    // Deselect the last selected item
+                    this.selectedOptions[this.selectedOptions.length - 1].selected = false;
+                    showError("You can only select up to 3 states at a time.");
+                }
+            });
+
+            // ALL USA Toggle
+            document.getElementById('btn_all_states').addEventListener('click', function() {
+                isAllStates = !isAllStates;
+                if (isAllStates) {
+                    this.classList.add('active');
+                    stateSelect.disabled = true;
+                } else {
+                    this.classList.remove('active');
+                    stateSelect.disabled = false;
+                }
+            });
+
+            // Toggle Employee Growth Inputs
+            const empOp = document.getElementById('emp_growth_op');
+            const empVal1 = document.getElementById('emp_growth_val1');
+            const empVal2 = document.getElementById('emp_growth_val2');
+            const empAnd = document.getElementById('emp_growth_and');
+            
+            empOp.addEventListener('change', function() {
+                if (this.value === 'above' || this.value === 'below') {
+                    empVal1.style.display = 'block';
+                    empVal2.style.display = 'none';
+                    empAnd.style.display = 'none';
+                } else if (this.value === 'between') {
+                    empVal1.style.display = 'block';
+                    empVal2.style.display = 'block';
+                    empAnd.style.display = 'block';
+                } else {
+                    empVal1.style.display = 'none';
+                    empVal2.style.display = 'none';
+                    empAnd.style.display = 'none';
+                }
+            });
+
+            // Search button
+            document.getElementById('btn_search').addEventListener('click', executeSearch);
+            document.getElementById('btn_refresh_reports').addEventListener('click', fetchReports);
+        });
+
+        async function fetchReports() {
+            const list = document.getElementById('reports_list');
+            list.innerHTML = '<span class="report-path">Loading reports...</span>';
+            try {
+                const res = await fetch('/api/reports');
+                const data = await res.json();
+                if (data.status !== 'success') {
+                    throw new Error(data.message || 'Could not load reports.');
+                }
+                renderReports(data.reports || []);
+            } catch (e) {
+                list.innerHTML = '<span class="report-path">Reports unavailable.</span>';
+            }
+        }
+
+        function renderReports(reports) {
+            const list = document.getElementById('reports_list');
+            list.innerHTML = '';
+            if (!reports.length) {
+                list.innerHTML = '<span class="report-path">No report files found.</span>';
+                return;
+            }
+            reports.forEach((report, index) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'report-chip';
+                btn.textContent = report.filename;
+                btn.title = report.path;
+                btn.addEventListener('click', () => loadReport(report, btn));
+                list.appendChild(btn);
+                if (index === 0) {
+                    loadReport(report, btn);
+                }
+            });
+        }
+
+        async function loadReport(report, button) {
+            document.querySelectorAll('.report-chip').forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+            const viewer = document.getElementById('report_viewer');
+            const pathLabel = document.getElementById('report_path');
+            viewer.style.display = 'block';
+            viewer.innerHTML = '<p>Loading report...</p>';
+            pathLabel.textContent = report.path;
+            try {
+                const res = await fetch('/api/report?path=' + encodeURIComponent(report.path));
+                const data = await res.json();
+                if (data.status !== 'success') {
+                    throw new Error(data.message || 'Could not load report.');
+                }
+                viewer.innerHTML = renderRelatedFiles(data.related_files || []) + markdownToHtml(data.content);
+                renderCsvPreviews(data.related_files || [], viewer);
+            } catch (e) {
+                viewer.innerHTML = '<p>Could not load this report.</p>';
+            }
+        }
+
+        function renderRelatedFiles(files) {
+            if (!files.length) {
+                return '';
+            }
+            const links = files.map(file => {
+                const href = '/api/report_file?path=' + encodeURIComponent(file.path);
+                const rowText = Number.isFinite(file.rows) ? ` (${file.rows} rows)` : '';
+                return `<a class="report-file-link" href="${href}" target="_blank" rel="noopener">${escapeHtml(file.filename)}${rowText}</a>`;
+            }).join('');
+            return `<div class="report-file-links">${links}</div>`;
+        }
+
+        async function renderCsvPreviews(files, viewer) {
+            const csvFiles = files.filter(file => file.path && file.path.endsWith('.csv'));
+            if (!csvFiles.length) {
+                return;
+            }
+
+            for (const file of csvFiles) {
+                try {
+                    const res = await fetch('/api/report_csv_preview?limit=200&path=' + encodeURIComponent(file.path));
+                    const data = await res.json();
+                    if (data.status !== 'success' || !data.columns.length) {
+                        continue;
+                    }
+                    viewer.insertAdjacentHTML('beforeend', csvPreviewToHtml(file, data));
+                } catch (e) {
+                    console.warn('Could not preview CSV', file.path, e);
+                }
+            }
+        }
+
+        function csvPreviewToHtml(file, preview) {
+            const rowLimitText = preview.rows.length >= 200 ? 'showing first 200 rows' : `${preview.rows.length} rows`;
+            const headers = preview.columns.map(column => `<th>${escapeHtml(column)}</th>`).join('');
+            const rows = preview.rows.map(row => {
+                const cells = preview.columns.map(column => `<td title="${escapeHtml(row[column])}">${escapeHtml(row[column])}</td>`).join('');
+                return `<tr>${cells}</tr>`;
+            }).join('');
+            return `
+                <section class="csv-preview">
+                    <h3>${escapeHtml(file.filename)} <span>${escapeHtml(rowLimitText)}</span></h3>
+                    <div class="csv-table-wrap">
+                        <table>
+                            <thead><tr>${headers}</tr></thead>
+                            <tbody>${rows}</tbody>
+                        </table>
+                    </div>
+                </section>
+            `;
+        }
+
+        function escapeHtml(value) {
+            return String(value || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
+        function inlineMarkdown(value) {
+            return escapeHtml(value)
+                .replace(/`([^`]+)`/g, '<code>$1</code>')
+                .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+        }
+
+        function markdownToHtml(markdown) {
+            const lines = String(markdown || '').split(/\r?\n/);
+            const html = [];
+            let inList = false;
+            let i = 0;
+
+            function closeList() {
+                if (inList) {
+                    html.push('</ul>');
+                    inList = false;
+                }
+            }
+
+            while (i < lines.length) {
+                const line = lines[i];
+                if (!line.trim()) {
+                    closeList();
+                    i += 1;
+                    continue;
+                }
+
+                if (line.startsWith('|') && lines[i + 1] && /^\|\s*---/.test(lines[i + 1])) {
+                    closeList();
+                    const headerCells = line.split('|').slice(1, -1).map(cell => inlineMarkdown(cell.trim()));
+                    html.push('<table><thead><tr>' + headerCells.map(cell => `<th>${cell}</th>`).join('') + '</tr></thead><tbody>');
+                    i += 2;
+                    while (i < lines.length && lines[i].startsWith('|')) {
+                        const cells = lines[i].split('|').slice(1, -1).map(cell => inlineMarkdown(cell.trim()));
+                        html.push('<tr>' + cells.map(cell => `<td>${cell}</td>`).join('') + '</tr>');
+                        i += 1;
+                    }
+                    html.push('</tbody></table>');
+                    continue;
+                }
+
+                if (line.startsWith('# ')) {
+                    closeList();
+                    html.push(`<h1>${inlineMarkdown(line.slice(2).trim())}</h1>`);
+                } else if (line.startsWith('## ')) {
+                    closeList();
+                    html.push(`<h2>${inlineMarkdown(line.slice(3).trim())}</h2>`);
+                } else if (line.startsWith('### ')) {
+                    closeList();
+                    html.push(`<h3>${inlineMarkdown(line.slice(4).trim())}</h3>`);
+                } else if (line.startsWith('- ')) {
+                    if (!inList) {
+                        html.push('<ul>');
+                        inList = true;
+                    }
+                    html.push(`<li>${inlineMarkdown(line.slice(2).trim())}</li>`);
+                } else {
+                    closeList();
+                    html.push(`<p>${inlineMarkdown(line.trim())}</p>`);
+                }
+                i += 1;
+            }
+            closeList();
+            return html.join('');
+        }
+
+        async function fetchFilters() {
+            try {
+                const res = await fetch('/api/lead_filters');
+                const data = await res.json();
+                
+                if (data.status === 'success') {
+                    const yearSelect = document.getElementById('plan_year');
+                    data.years.forEach(y => {
+                        const opt = document.createElement('option');
+                        opt.value = y;
+                        opt.textContent = y;
+                        yearSelect.appendChild(opt);
+                    });
+
+                    const stateSelect = document.getElementById('state_select');
+                    data.states.forEach(s => {
+                        const opt = document.createElement('option');
+                        opt.value = s;
+                        opt.textContent = s;
+                        stateSelect.appendChild(opt);
+                    });
+                }
+            } catch (e) {
+                console.error("Failed to load filters", e);
+            }
+        }
+
+        function showError(msg) {
+            const toast = document.getElementById('error-toast');
+            toast.textContent = msg;
+            toast.style.display = 'block';
+            setTimeout(() => { toast.style.display = 'none'; }, 5000);
+        }
+
+        function isValidNumber(val) {
+            if (!val || val.trim() === '') return true; // optional fields
+            return !isNaN(val) && !isNaN(parseFloat(val));
+        }
+
+        async function executeSearch() {
+            // Validation
+            const minEmp = document.getElementById('min_emp').value;
+            const maxEmp = document.getElementById('max_emp').value;
+            const minAssets = document.getElementById('min_assets').value;
+            const maxAssets = document.getElementById('max_assets').value;
+
+            if (!isValidNumber(minEmp) || !isValidNumber(maxEmp) || !isValidNumber(minAssets) || !isValidNumber(maxAssets)) {
+                showError("Validation Error: Please ensure Employee and Asset fields contain only valid numbers.");
+                return;
+            }
+
+            // Gather Payload
+            const stateSelect = document.getElementById('state_select');
+            const selectedStates = Array.from(stateSelect.selectedOptions).map(o => o.value);
+            const finalStates = isAllStates ? ["ALL"] : selectedStates;
+            
+            if (finalStates.length === 0) {
+                showError("Please select at least 1 state or toggle ALL USA.");
+                return;
+            }
+
+            const payload = {
+                plan_year: document.getElementById('plan_year').value,
+                states: finalStates,
+                min_emp: minEmp,
+                max_emp: maxEmp,
+                min_assets: minAssets,
+                max_assets: maxAssets,
+                emp_growth_op: document.getElementById('emp_growth_op').value,
+                emp_growth_val1: document.getElementById('emp_growth_val1').value,
+                emp_growth_val2: document.getElementById('emp_growth_val2').value
+            };
+
+            // UI Loading State
+            document.getElementById('table_container').style.display = 'none';
+            document.getElementById('main_loader').style.display = 'flex';
+            document.getElementById('error-toast').style.display = 'none';
+
+            try {
+                const res = await fetch('/api/generate_leads', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                
+                const data = await res.json();
+                
+                if (data.status === 'success') {
+                    renderTable(data.data);
+                } else {
+                    showError("Database Error: " + data.message);
+                }
+            } catch (e) {
+                showError("Network Error: Failed to contact the server.");
+            } finally {
+                document.getElementById('main_loader').style.display = 'none';
+            }
+        }
+
+        function renderTable(rows) {
+            currentRows = rows;
+            const tbody = document.getElementById('results_tbody');
+            tbody.innerHTML = '';
+
+            if (rows.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="11" style="text-align: center; padding: 2rem;">No leads found for these filters.</td></tr>';
+                document.getElementById('table_container').style.display = 'block';
+                return;
+            }
+
+            const formatMoney = (val) => val != null ? new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 }).format(val) : 'N/A';
+            const formatPct = (val) => val != null ? val.toFixed(1) + '%' : 'N/A';
+
+            rows.forEach((row, idx) => {
+                const tr = document.createElement('tr');
+                
+                const growthColor = row.asset_pct_growth > 0 ? 'var(--success-color)' : 'var(--warning-color)';
+                const empGrowthColor = row.emp_pct_growth > 0 ? 'var(--success-color)' : 'var(--warning-color)';
+                
+                tr.innerHTML = `
+                    <td><span class="badge">${row.ein}</span></td>
+                    <td class="sponsor-name">${row.sponsor_name}</td>
+                    <td><div style="max-width: 250px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${row.plan_name}">${row.plan_name}</div></td>
+                    <td class="numeric">${row.participants_eoy}</td>
+                    <td class="numeric" style="color: ${empGrowthColor}; font-weight: 500;">${formatPct(row.emp_pct_growth)}</td>
+                    <td class="numeric">${formatMoney(row.net_assets_eoy_amt)}</td>
+                    <td class="numeric">${formatMoney(row.avg_asset_participant)}</td>
+                    <td class="numeric" style="color: ${growthColor}; font-weight: 500;">${formatPct(row.asset_pct_growth)}</td>
+                    <td class="numeric">${formatPct(row.loan_pct_assets)}</td>
+                    <td>
+                        <div style="display: flex; gap: 0.5rem; align-items: center; white-space: nowrap;">
+                            <a href="${row.fallback_website}" target="_blank" class="btn-link btn-google" id="web_link_${idx}">Google Search</a>
+                            <button class="btn-link btn-enrich" id="web_btn_${idx}" onclick="enrichUrl(${idx}, 'website')">API</button>
+                        </div>
+                    </td>
+                    <td>
+                        <div style="display: flex; gap: 0.5rem; align-items: center; white-space: nowrap;">
+                            <a href="${row.fallback_linkedin}" target="_blank" class="btn-link btn-linkedin" id="lin_link_${idx}">LinkedIn Search</a>
+                            <button class="btn-link btn-enrich" onclick="enrichUrl(${idx}, 'linkedin')">Company</button>
+                            <a href="#" target="_blank" class="btn-link btn-linkedin" id="people_link_${idx}" style="display: none;"></a>
+                            <button class="btn-link btn-enrich" onclick="enrichUrl(${idx}, 'people')">People</button>
+                        </div>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+
+            document.getElementById('table_container').style.display = 'block';
+        }
+
+        async function enrichUrl(idx, type) {
+            const btn = event.target;
+            const row = currentRows[idx];
+            if (!row) {
+                btn.textContent = 'Missing row';
+                return;
+            }
+            btn.textContent = '...';
+            btn.disabled = true;
+
+            try {
+                const res = await fetch('/api/enrich_url', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        type,
+                        sponsor: row.sponsor_name,
+                        state: row.state,
+                        city: row.city,
+                        zip: row.zip,
+                        address: row.address
+                    })
+                });
+                
+                const data = await res.json();
+                if (data.status === 'success') {
+                    let linkEl;
+                    if (type === 'people') {
+                        linkEl = document.getElementById(`people_link_${idx}`);
+                        linkEl.style.display = 'inline-block';
+                    } else {
+                        linkEl = document.getElementById(`${type === 'website' ? 'web' : 'lin'}_link_${idx}`);
+                    }
+                    linkEl.href = data.url;
+                    
+                    if (type === 'website') {
+                        linkEl.textContent = '★ Main Website';
+                    } else if (type === 'people') {
+                        linkEl.textContent = '★ LinkedIn People';
+                    } else {
+                        linkEl.textContent = '★ LinkedIn Company';
+                    }
+                    
+                    linkEl.className = `btn-link btn-enriched-success`;
+                    btn.style.display = 'none'; // hide enrich button
+                } else {
+                    btn.innerHTML = 'Not Found';
+                    btn.style.backgroundColor = '#6c757d';
+                    btn.style.borderColor = '#6c757d';
+                }
+            } catch (e) {
+                btn.textContent = 'Error';
+            }
+        }
+    </script>
+</body>
+</html>

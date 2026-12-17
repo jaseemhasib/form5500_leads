@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+output/serpapi_cache.json
+.serpapi_accounts.json
+__pycache__/
+venv/
+
+# macOS & compiled Python
+.DS_Store
+*.pyc
+
+# Bulk DOL datasets & generated lead exports
+alldata/
+data_files/
+output/
+
+# macOS & compiled Python
+.DS_Store
+*.pyc
+# Bulk DOL datasets & generated lead exports
+alldata/
+data_files/
+output/

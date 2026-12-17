@@ -1,0 +1,491 @@
+Ticker,Company,GICS_Sector,State_or_Country,CIK,EIN,EDGAR_URL
+A,Agilent Technologies,Health Care,CA,1090872,77-0518772,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090872&type=10-K&dateb=&owner=include&count=5
+AAPL,Apple Inc,Information Technology,CA,320193,94-2404110,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320193&type=10-K&dateb=&owner=include&count=5
+ABBV,AbbVie Inc,Health Care,IL,1551152,32-0375147,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551152&type=10-K&dateb=&owner=include&count=5
+ABT,Abbott Laboratories,Health Care,IL,1800,36-2687559,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000001800&type=10-K&dateb=&owner=include&count=5
+ACGL,Arch Capital Group,Financials,Bermuda,947484,,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000947484&type=10-K&dateb=&owner=include&count=5
+ACN,Accenture plc,Information Technology,Ireland,1467373,98-0372006,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001467373&type=10-K&dateb=&owner=include&count=5
+ADBE,Adobe Inc,Information Technology,CA,796343,77-0019522,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000796343&type=10-K&dateb=&owner=include&count=5
+ADI,Analog Devices Inc,Information Technology,MA,6281,04-2348234,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000006281&type=10-K&dateb=&owner=include&count=5
+ADM,Archer-Daniels-Midland,Consumer Staples,IL,7084,41-0129150,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000007084&type=10-K&dateb=&owner=include&count=5
+ADP,Automatic Data Processing,Information Technology,NJ,12063,22-1467904,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000012063&type=10-K&dateb=&owner=include&count=5
+ADSK,Autodesk Inc,Information Technology,CA,815749,94-2819853,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000815749&type=10-K&dateb=&owner=include&count=5
+AEE,Ameren Corp,Utilities,MO,1002910,43-1723446,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001002910&type=10-K&dateb=&owner=include&count=5
+AEP,American Electric Power,Utilities,OH,4904,13-4922640,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004904&type=10-K&dateb=&owner=include&count=5
+AES,AES Corp,Utilities,VA,874761,54-1232781,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874761&type=10-K&dateb=&owner=include&count=5
+AFL,Aflac Inc,Financials,GA,4977,58-1167100,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004977&type=10-K&dateb=&owner=include&count=5
+AIG,American International Group,Financials,NY,5272,13-2592361,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000005272&type=10-K&dateb=&owner=include&count=5
+AIZ,Assurant Inc,Financials,NY,1267238,39-1126612,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001267238&type=10-K&dateb=&owner=include&count=5
+AJG,Arthur J Gallagher,Financials,IL,354190,36-2102902,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000354190&type=10-K&dateb=&owner=include&count=5
+AKAM,Akamai Technologies,Information Technology,MA,1086222,04-3432319,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001086222&type=10-K&dateb=&owner=include&count=5
+ALB,Albemarle Corp,Materials,NC,915779,54-1692118,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000915779&type=10-K&dateb=&owner=include&count=5
+ALGN,Align Technology,Health Care,CA,1097869,94-3228429,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001097869&type=10-K&dateb=&owner=include&count=5
+ALK,Alaska Air Group,Industrials,WA,766421,92-0014225,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766421&type=10-K&dateb=&owner=include&count=5
+ALL,Allstate Corp,Financials,IL,899051,36-3871531,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000899051&type=10-K&dateb=&owner=include&count=5
+ALLE,Allegion plc,Industrials,Ireland,1579241,98-1108320,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579241&type=10-K&dateb=&owner=include&count=5
+AMAT,Applied Materials Inc,Information Technology,CA,796343,94-1655431,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000796343&type=10-K&dateb=&owner=include&count=5
+AMCR,Amcor plc,Materials,Switzerland,1748157,,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001748157&type=10-K&dateb=&owner=include&count=5
+AMD,Advanced Micro Devices,Information Technology,CA,2488,94-1692300,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000002488&type=10-K&dateb=&owner=include&count=5
+AME,Ametek Inc,Industrials,PA,14846,14-1682544,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014846&type=10-K&dateb=&owner=include&count=5
+AMGN,Amgen Inc,Health Care,CA,820081,95-3540776,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000820081&type=10-K&dateb=&owner=include&count=5
+AMP,Ameriprise Financial,Financials,MN,820081,13-3180880,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000820081&type=10-K&dateb=&owner=include&count=5
+AMT,American Tower Corp,Real Estate,MA,1053507,65-0723837,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001053507&type=10-K&dateb=&owner=include&count=5
+AMZN,Amazon.com Inc,Consumer Discretionary,WA,1018724,91-1646860,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001018724&type=10-K&dateb=&owner=include&count=5
+ANET,Arista Networks,Information Technology,CA,1313925,20-1751580,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001313925&type=10-K&dateb=&owner=include&count=5
+ANSS,Ansys Inc,Information Technology,PA,820081,23-2372928,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000820081&type=10-K&dateb=&owner=include&count=5
+AON,Aon plc,Financials,UK,315293,98-1030287,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315293&type=10-K&dateb=&owner=include&count=5
+AOS,A. O. Smith Corp,Industrials,WI,91142,39-0619060,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000091142&type=10-K&dateb=&owner=include&count=5
+APA,APA Corp,Energy,TX,1680139,71-0974913,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001680139&type=10-K&dateb=&owner=include&count=5
+APD,Air Products & Chemicals,Materials,PA,2969,23-1274455,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000002969&type=10-K&dateb=&owner=include&count=5
+APH,Amphenol Corp,Information Technology,CT,820313,22-2785165,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000820313&type=10-K&dateb=&owner=include&count=5
+APO,Apollo Global Management,Financials,NY,1411579,20-8875684,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001411579&type=10-K&dateb=&owner=include&count=5
+APTV,Aptiv plc,Consumer Discretionary,Ireland,1521332,98-1029551,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001521332&type=10-K&dateb=&owner=include&count=5
+ARE,Alexandria Real Estate,Real Estate,MD,1043382,95-4502084,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043382&type=10-K&dateb=&owner=include&count=5
+ATO,Atmos Energy Corp,Utilities,TX,14272,75-1743247,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=5
+AVB,AvalonBay Communities,Real Estate,VA,915912,77-0404990,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000915912&type=10-K&dateb=&owner=include&count=5
+AVGO,Broadcom Inc,Information Technology,CA,1730168,35-2617337,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001730168&type=10-K&dateb=&owner=include&count=5
+AVY,Avery Dennison Corp,Materials,CA,8818,95-1492188,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000008818&type=10-K&dateb=&owner=include&count=5
+AWK,American Water Works,Utilities,NJ,1410172,51-0063696,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001410172&type=10-K&dateb=&owner=include&count=5
+AXON,Axon Enterprise Inc,Industrials,AZ,1069183,86-0741227,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001069183&type=10-K&dateb=&owner=include&count=5
+AXP,American Express Co,Financials,NY,4962,13-4922250,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004962&type=10-K&dateb=&owner=include&count=5
+AZO,AutoZone Inc,Consumer Discretionary,TN,866787,62-1482048,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000866787&type=10-K&dateb=&owner=include&count=5
+BA,Boeing Co,Industrials,VA,12927,91-0425694,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000012927&type=10-K&dateb=&owner=include&count=5
+BAC,Bank of America Corp,Financials,NC,70858,56-0906609,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000070858&type=10-K&dateb=&owner=include&count=5
+BALL,Ball Corp,Materials,CO,9389,35-0160610,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000009389&type=10-K&dateb=&owner=include&count=5
+BAX,Baxter International,Health Care,IL,10456,36-0781620,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000010456&type=10-K&dateb=&owner=include&count=5
+BBY,Best Buy Co,Consumer Discretionary,MN,764478,41-0907483,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000764478&type=10-K&dateb=&owner=include&count=5
+BDX,Becton Dickinson,Health Care,NJ,10795,22-0760120,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000010795&type=10-K&dateb=&owner=include&count=5
+BEN,Franklin Resources,Financials,CA,38777,13-2670991,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000038777&type=10-K&dateb=&owner=include&count=5
+BF.B,Brown-Forman Corp,Consumer Staples,KY,14693,61-0143150,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014693&type=10-K&dateb=&owner=include&count=5
+BG,Bunge Global SA,Consumer Staples,MO,1144519,,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001144519&type=10-K&dateb=&owner=include&count=5
+BIIB,Biogen Inc,Health Care,MA,875320,33-0112229,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875320&type=10-K&dateb=&owner=include&count=5
+BK,Bank of New York Mellon,Financials,NY,1390777,13-2614959,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001390777&type=10-K&dateb=&owner=include&count=5
+BKNG,Booking Holdings,Consumer Discretionary,CT,1075531,06-1528493,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001075531&type=10-K&dateb=&owner=include&count=5
+BKR,Baker Hughes Co,Energy,TX,1701605,74-1690700,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001701605&type=10-K&dateb=&owner=include&count=5
+BLDR,Builders FirstSource,Industrials,TX,1316689,52-2390408,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001316689&type=10-K&dateb=&owner=include&count=5
+BLK,BlackRock Inc,Financials,NY,1364742,32-0174431,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001364742&type=10-K&dateb=&owner=include&count=5
+BMY,Bristol-Myers Squibb,Health Care,NY,14272,22-0790350,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014272&type=10-K&dateb=&owner=include&count=5
+BR,Broadridge Financial,Information Technology,NY,1383312,32-0020027,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001383312&type=10-K&dateb=&owner=include&count=5
+BRK.B,Berkshire Hathaway,Financials,NE,1067983,47-0813844,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067983&type=10-K&dateb=&owner=include&count=5
+BRO,Brown & Brown Inc,Financials,FL,14846,59-0864469,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000014846&type=10-K&dateb=&owner=include&count=5
+BSX,Boston Scientific Corp,Health Care,MA,885978,04-2695240,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000885978&type=10-K&dateb=&owner=include&count=5
+BWA,BorgWarner Inc,Consumer Discretionary,MI,908255,13-3404508,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000908255&type=10-K&dateb=&owner=include&count=5
+BX,Blackstone Inc,Financials,NY,1393818,20-8875684,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001393818&type=10-K&dateb=&owner=include&count=5
+BXP,BXP Inc,Real Estate,MA,1037540,04-2473675,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001037540&type=10-K&dateb=&owner=include&count=5
+C,Citigroup Inc,Financials,NY,831001,52-1568099,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000831001&type=10-K&dateb=&owner=include&count=5
+CAG,Conagra Brands,Consumer Staples,IL,23217,47-0328774,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000023217&type=10-K&dateb=&owner=include&count=5
+CAH,Cardinal Health Inc,Health Care,OH,721371,31-0958666,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000721371&type=10-K&dateb=&owner=include&count=5
+CARR,Carrier Global Corp,Industrials,FL,1783398,83-4300833,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001783398&type=10-K&dateb=&owner=include&count=5
+CAT,Caterpillar Inc,Industrials,TX,18230,37-0602744,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000018230&type=10-K&dateb=&owner=include&count=5
+CB,Chubb Ltd,Financials,Switzerland,896429,98-0091805,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896429&type=10-K&dateb=&owner=include&count=5
+CBOE,Cboe Global Markets,Financials,IL,1374310,20-1778467,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001374310&type=10-K&dateb=&owner=include&count=5
+CBRE,CBRE Group,Real Estate,TX,1138118,94-1822976,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001138118&type=10-K&dateb=&owner=include&count=5
+CCI,Crown Castle Inc,Real Estate,TX,1051512,76-0470458,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001051512&type=10-K&dateb=&owner=include&count=5
+CCL,Carnival Corp,Consumer Discretionary,FL,723254,59-1562976,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723254&type=10-K&dateb=&owner=include&count=5
+CDNS,Cadence Design Systems,Information Technology,CA,813672,77-0170610,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000813672&type=10-K&dateb=&owner=include&count=5
+CDW,CDW Corp,Information Technology,IL,1518715,36-4310838,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001518715&type=10-K&dateb=&owner=include&count=5
+CE,Celanese Corp,Materials,TX,1306830,98-0420726,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001306830&type=10-K&dateb=&owner=include&count=5
+CEG,Constellation Energy,Utilities,IL,1868275,06-1591442,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001868275&type=10-K&dateb=&owner=include&count=5
+CF,CF Industries Holdings,Materials,IL,1324789,20-2697435,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001324789&type=10-K&dateb=&owner=include&count=5
+CFG,Citizens Financial Group,Financials,RI,1557098,05-0494915,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001557098&type=10-K&dateb=&owner=include&count=5
+CHD,Church & Dwight Co,Consumer Staples,NJ,313927,13-4996950,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000313927&type=10-K&dateb=&owner=include&count=5
+CHRW,C.H. Robinson Worldwide,Industrials,MN,1043277,41-0957541,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043277&type=10-K&dateb=&owner=include&count=5
+CHTR,Charter Communications,Communication Services,CT,1091334,84-1496755,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001091334&type=10-K&dateb=&owner=include&count=5
+CI,Cigna Group,Health Care,CT,1739940,82-4007046,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001739940&type=10-K&dateb=&owner=include&count=5
+CINF,Cincinnati Financial,Financials,OH,20286,31-0743678,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000020286&type=10-K&dateb=&owner=include&count=5
+CL,Colgate-Palmolive Co,Consumer Staples,NY,21665,13-1815595,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021665&type=10-K&dateb=&owner=include&count=5
+CLX,Clorox Co,Consumer Staples,CA,21076,31-0595760,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021076&type=10-K&dateb=&owner=include&count=5
+CMA,Comerica Inc,Financials,TX,28412,38-1998421,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000028412&type=10-K&dateb=&owner=include&count=5
+CMCSA,Comcast Corp,Communication Services,PA,1166691,27-0000798,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001166691&type=10-K&dateb=&owner=include&count=5
+CME,CME Group Inc,Financials,IL,1156375,36-4459170,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001156375&type=10-K&dateb=&owner=include&count=5
+CMG,Chipotle Mexican Grill,Consumer Discretionary,CA,1058090,86-0807256,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001058090&type=10-K&dateb=&owner=include&count=5
+CMI,Cummins Inc,Industrials,IN,26172,35-0257090,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000026172&type=10-K&dateb=&owner=include&count=5
+CMS,CMS Energy Corp,Utilities,MI,811156,38-2726431,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000811156&type=10-K&dateb=&owner=include&count=5
+CNC,Centene Corp,Health Care,MO,1071739,25-1725308,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001071739&type=10-K&dateb=&owner=include&count=5
+CNP,CenterPoint Energy,Utilities,TX,1130310,74-0694415,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001130310&type=10-K&dateb=&owner=include&count=5
+COF,Capital One Financial,Financials,VA,927628,54-1719854,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000927628&type=10-K&dateb=&owner=include&count=5
+COO,Cooper Companies,Health Care,CA,711404,94-2657624,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000711404&type=10-K&dateb=&owner=include&count=5
+COP,ConocoPhillips,Energy,TX,1163165,01-0562944,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001163165&type=10-K&dateb=&owner=include&count=5
+COR,Cencora Inc,Health Care,PA,1140859,23-3408024,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001140859&type=10-K&dateb=&owner=include&count=5
+COST,Costco Wholesale Corp,Consumer Staples,WA,909832,91-1223280,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000909832&type=10-K&dateb=&owner=include&count=5
+CPAY,Corpay Inc,Information Technology,GA,1175454,72-1521849,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001175454&type=10-K&dateb=&owner=include&count=5
+CPB,Campbell Soup Co,Consumer Staples,NJ,16160,21-0419870,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000016160&type=10-K&dateb=&owner=include&count=5
+CPRT,Copart Inc,Industrials,TX,723254,94-2984527,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723254&type=10-K&dateb=&owner=include&count=5
+CPT,Camden Property Trust,Real Estate,TX,906163,76-6088377,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000906163&type=10-K&dateb=&owner=include&count=5
+CRL,Charles River Laboratories,Health Care,MA,16868,22-2098394,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000016868&type=10-K&dateb=&owner=include&count=5
+CRM,Salesforce Inc,Information Technology,CA,1108524,94-3320693,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001108524&type=10-K&dateb=&owner=include&count=5
+CRWD,CrowdStrike Holdings,Information Technology,TX,1517396,27-3509786,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001517396&type=10-K&dateb=&owner=include&count=5
+CSCO,Cisco Systems Inc,Information Technology,CA,858877,77-0059951,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000858877&type=10-K&dateb=&owner=include&count=5
+CSGP,CoStar Group,Real Estate,VA,1057352,52-2172978,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001057352&type=10-K&dateb=&owner=include&count=5
+CSX,CSX Corp,Industrials,FL,277948,62-1051971,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000277948&type=10-K&dateb=&owner=include&count=5
+CTAS,Cintas Corp,Industrials,OH,723254,31-1678067,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723254&type=10-K&dateb=&owner=include&count=5
+CTRA,Coterra Energy Inc,Energy,TX,858470,02-0508462,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000858470&type=10-K&dateb=&owner=include&count=5
+CTSH,Cognizant Technology Solutions,Information Technology,NJ,1058290,13-3621989,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001058290&type=10-K&dateb=&owner=include&count=5
+CTVA,Corteva Inc,Materials,IN,1755672,82-4979096,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001755672&type=10-K&dateb=&owner=include&count=5
+CVS,CVS Health Corp,Health Care,RI,64803,05-0494040,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000064803&type=10-K&dateb=&owner=include&count=5
+CVX,Chevron Corp,Energy,CA,93410,94-0890210,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000093410&type=10-K&dateb=&owner=include&count=5
+CZR,Caesars Entertainment,Consumer Discretionary,NV,1059191,62-1411755,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001059191&type=10-K&dateb=&owner=include&count=5
+D,Dominion Energy,Utilities,VA,715072,54-1229948,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000715072&type=10-K&dateb=&owner=include&count=5
+DAL,Delta Air Lines,Industrials,GA,27904,58-0218548,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000027904&type=10-K&dateb=&owner=include&count=5
+DD,DuPont de Nemours,Materials,DE,1666700,81-1224539,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001666700&type=10-K&dateb=&owner=include&count=5
+DE,Deere & Co,Industrials,IL,315189,36-2382580,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000315189&type=10-K&dateb=&owner=include&count=5
+DFS,Discover Financial Services,Financials,IL,1393612,36-2517428,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001393612&type=10-K&dateb=&owner=include&count=5
+DG,Dollar General Corp,Consumer Discretionary,TN,29534,61-0502099,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000029534&type=10-K&dateb=&owner=include&count=5
+DHI,D.R. Horton Inc,Consumer Discretionary,TX,45012,75-2386963,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000045012&type=10-K&dateb=&owner=include&count=5
+DHR,Danaher Corp,Health Care,DC,313616,59-1995548,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000313616&type=10-K&dateb=&owner=include&count=5
+DIS,Walt Disney Co,Communication Services,CA,1001860,95-4545390,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001001860&type=10-K&dateb=&owner=include&count=5
+DLR,Digital Realty Trust,Real Estate,TX,1297996,26-0308505,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001297996&type=10-K&dateb=&owner=include&count=5
+DLTR,Dollar Tree Inc,Consumer Discretionary,VA,935703,26-2018846,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000935703&type=10-K&dateb=&owner=include&count=5
+DOC,Healthpeak Properties,Real Estate,CO,765880,33-0091377,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000765880&type=10-K&dateb=&owner=include&count=5
+DOV,Dover Corp,Industrials,IL,29905,53-0257888,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000029905&type=10-K&dateb=&owner=include&count=5
+DOW,Dow Inc,Materials,MI,1751788,30-1000030,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001751788&type=10-K&dateb=&owner=include&count=5
+DPZ,Domino's Pizza Inc,Consumer Discretionary,MI,1286681,38-2511577,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001286681&type=10-K&dateb=&owner=include&count=5
+DRI,Darden Restaurants,Consumer Discretionary,FL,1301063,59-2239435,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001301063&type=10-K&dateb=&owner=include&count=5
+DTE,DTE Energy Co,Utilities,MI,28385,38-3217752,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000028385&type=10-K&dateb=&owner=include&count=5
+DUK,Duke Energy Corp,Utilities,NC,1326160,20-2777218,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326160&type=10-K&dateb=&owner=include&count=5
+DVA,DaVita Inc,Health Care,CO,927066,51-0354549,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000927066&type=10-K&dateb=&owner=include&count=5
+DVN,Devon Energy Corp,Energy,OK,1090012,73-1567067,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090012&type=10-K&dateb=&owner=include&count=5
+DXCM,DexCom Inc,Health Care,CA,1093557,33-0837755,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001093557&type=10-K&dateb=&owner=include&count=5
+EA,Electronic Arts Inc,Communication Services,CA,712515,94-1838523,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000712515&type=10-K&dateb=&owner=include&count=5
+EBAY,eBay Inc,Consumer Discretionary,CA,1045810,77-0430924,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=5
+ECL,Ecolab Inc,Materials,MN,31462,41-0231510,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000031462&type=10-K&dateb=&owner=include&count=5
+ED,Consolidated Edison,Utilities,NY,1047862,13-5308800,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001047862&type=10-K&dateb=&owner=include&count=5
+EFX,Equifax Inc,Industrials,GA,33185,58-0401110,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033185&type=10-K&dateb=&owner=include&count=5
+EG,Everest Group Ltd,Financials,Bermuda,1095012,98-0418357,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001095012&type=10-K&dateb=&owner=include&count=5
+EIX,Edison International,Utilities,CA,827054,95-4137452,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000827054&type=10-K&dateb=&owner=include&count=5
+EL,Estee Lauder Cos,Consumer Staples,NY,1001250,11-2408943,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001001250&type=10-K&dateb=&owner=include&count=5
+ELV,Elevance Health Inc,Health Care,IN,1156039,35-2145715,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001156039&type=10-K&dateb=&owner=include&count=5
+EMN,Eastman Chemical Co,Materials,TN,915389,62-1289312,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000915389&type=10-K&dateb=&owner=include&count=5
+EMR,Emerson Electric Co,Industrials,MO,32604,43-0259330,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000032604&type=10-K&dateb=&owner=include&count=5
+ENPH,Enphase Energy Inc,Information Technology,CA,1463101,20-4645388,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001463101&type=10-K&dateb=&owner=include&count=5
+EOG,EOG Resources Inc,Energy,TX,821189,33-0051987,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000821189&type=10-K&dateb=&owner=include&count=5
+EPAM,EPAM Systems Inc,Information Technology,PA,1352010,22-3536754,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001352010&type=10-K&dateb=&owner=include&count=5
+EQIX,Equinix Inc,Real Estate,CA,1101239,77-0487521,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001101239&type=10-K&dateb=&owner=include&count=5
+EQR,Equity Residential,Real Estate,IL,906107,36-3894853,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000906107&type=10-K&dateb=&owner=include&count=5
+EQT,EQT Corp,Energy,PA,33213,25-0464690,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000033213&type=10-K&dateb=&owner=include&count=5
+ES,Eversource Energy,Utilities,CT,72741,04-2147929,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000072741&type=10-K&dateb=&owner=include&count=5
+ESS,Essex Property Trust,Real Estate,CA,920522,77-0420107,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000920522&type=10-K&dateb=&owner=include&count=5
+ETN,Eaton Corp plc,Industrials,Ireland,31462,98-1306419,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000031462&type=10-K&dateb=&owner=include&count=5
+ETR,Entergy Corp,Utilities,LA,65301,72-0521263,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000065301&type=10-K&dateb=&owner=include&count=5
+ETSY,Etsy Inc,Consumer Discretionary,NY,1370637,45-3523483,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001370637&type=10-K&dateb=&owner=include&count=5
+EVRG,Evergy Inc,Utilities,KS,1711269,48-1293924,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001711269&type=10-K&dateb=&owner=include&count=5
+EW,Edwards Lifesciences,Health Care,CA,1099590,36-2554642,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001099590&type=10-K&dateb=&owner=include&count=5
+EXC,Exelon Corp,Utilities,IL,1109357,23-2990190,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001109357&type=10-K&dateb=&owner=include&count=5
+EXPD,Expeditors International,Industrials,WA,746515,91-1069248,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000746515&type=10-K&dateb=&owner=include&count=5
+EXPE,Expedia Group,Consumer Discretionary,WA,1324424,20-2705720,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001324424&type=10-K&dateb=&owner=include&count=5
+EXR,Extra Space Storage,Real Estate,UT,1289490,20-1563921,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001289490&type=10-K&dateb=&owner=include&count=5
+F,Ford Motor Co,Consumer Discretionary,MI,37996,38-0549190,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000037996&type=10-K&dateb=&owner=include&count=5
+FANG,Diamondback Energy,Energy,TX,1539838,45-3868985,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001539838&type=10-K&dateb=&owner=include&count=5
+FAST,Fastenal Co,Industrials,MN,815556,41-0948415,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000815556&type=10-K&dateb=&owner=include&count=5
+FCX,Freeport-McMoRan Inc,Materials,AZ,831002,74-0332743,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000831002&type=10-K&dateb=&owner=include&count=5
+FDS,FactSet Research Systems,Financials,CT,1013237,13-3891429,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001013237&type=10-K&dateb=&owner=include&count=5
+FDX,FedEx Corp,Industrials,TN,1048911,62-1721435,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001048911&type=10-K&dateb=&owner=include&count=5
+FE,FirstEnergy Corp,Utilities,OH,37996,34-1843785,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000037996&type=10-K&dateb=&owner=include&count=5
+FFIV,F5 Inc,Information Technology,WA,1048695,91-1605464,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001048695&type=10-K&dateb=&owner=include&count=5
+FI,Fiserv Inc,Information Technology,WI,798354,39-1506125,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000798354&type=10-K&dateb=&owner=include&count=5
+FICO,Fair Isaac Corp (FICO),Information Technology,CA,814547,94-1735915,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000814547&type=10-K&dateb=&owner=include&count=5
+FIS,Fidelity National Information Services,Information Technology,FL,798354,37-1490331,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000798354&type=10-K&dateb=&owner=include&count=5
+FITB,Fifth Third Bancorp,Financials,OH,35527,31-0351120,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000035527&type=10-K&dateb=&owner=include&count=5
+FOX,Fox Corp (B),Communication Services,NY,1754301,83-0054243,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001754301&type=10-K&dateb=&owner=include&count=5
+FOXA,Fox Corp (A),Communication Services,NY,1754301,83-0054243,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001754301&type=10-K&dateb=&owner=include&count=5
+FRT,Federal Realty Investment Trust,Real Estate,MD,34903,52-0782497,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000034903&type=10-K&dateb=&owner=include&count=5
+FSLR,First Solar Inc,Information Technology,AZ,883975,20-4956638,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883975&type=10-K&dateb=&owner=include&count=5
+FTNT,Fortinet Inc,Information Technology,CA,1262039,77-0560389,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001262039&type=10-K&dateb=&owner=include&count=5
+FTV,Fortive Corp,Industrials,WA,1659166,47-1643061,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001659166&type=10-K&dateb=&owner=include&count=5
+GD,General Dynamics Corp,Industrials,VA,40533,13-1673534,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040533&type=10-K&dateb=&owner=include&count=5
+GDDY,GoDaddy Inc,Information Technology,AZ,1609711,46-5116701,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001609711&type=10-K&dateb=&owner=include&count=5
+GE,GE Aerospace,Industrials,MA,40533,14-1673296,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040533&type=10-K&dateb=&owner=include&count=5
+GEHC,GE HealthCare Technologies,Health Care,IL,1932393,88-1716944,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001932393&type=10-K&dateb=&owner=include&count=5
+GEN,Gen Digital Inc,Information Technology,AZ,849399,77-0181864,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000849399&type=10-K&dateb=&owner=include&count=5
+GEV,GE Vernova,Industrials,MA,1852189,92-3509001,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001852189&type=10-K&dateb=&owner=include&count=5
+GILD,Gilead Sciences Inc,Health Care,CA,882184,94-3047598,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000882184&type=10-K&dateb=&owner=include&count=5
+GIS,General Mills Inc,Consumer Staples,MN,40570,41-0274440,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040570&type=10-K&dateb=&owner=include&count=5
+GL,Globe Life Inc,Financials,TX,98752,63-0780404,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000098752&type=10-K&dateb=&owner=include&count=5
+GLW,Corning Inc,Information Technology,NY,24741,16-0393470,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000024741&type=10-K&dateb=&owner=include&count=5
+GM,General Motors Co,Consumer Discretionary,MI,1467858,27-0756180,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001467858&type=10-K&dateb=&owner=include&count=5
+GNRC,Generac Holdings,Industrials,WI,1474735,27-0337101,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001474735&type=10-K&dateb=&owner=include&count=5
+GOOG,Alphabet Inc (C),Communication Services,CA,1652044,61-1767919,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=10-K&dateb=&owner=include&count=5
+GOOGL,Alphabet Inc (A),Communication Services,CA,1652044,61-1767919,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652044&type=10-K&dateb=&owner=include&count=5
+GPC,Genuine Parts Co,Consumer Discretionary,GA,40987,58-0254510,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000040987&type=10-K&dateb=&owner=include&count=5
+GPN,Global Payments Inc,Information Technology,GA,1175454,58-2567903,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001175454&type=10-K&dateb=&owner=include&count=5
+GRMN,Garmin Ltd,Consumer Discretionary,Switzerland,1121788,98-0229227,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001121788&type=10-K&dateb=&owner=include&count=5
+GS,Goldman Sachs Group,Financials,NY,886982,13-4019460,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000886982&type=10-K&dateb=&owner=include&count=5
+GWW,W.W. Grainger Inc,Industrials,IL,277135,36-1150280,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000277135&type=10-K&dateb=&owner=include&count=5
+HAL,Halliburton Co,Energy,TX,45012,75-2677995,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000045012&type=10-K&dateb=&owner=include&count=5
+HAS,Hasbro Inc,Consumer Discretionary,RI,46080,05-0155090,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000046080&type=10-K&dateb=&owner=include&count=5
+HBAN,Huntington Bancshares,Financials,OH,49196,31-0724920,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049196&type=10-K&dateb=&owner=include&count=5
+HCA,HCA Healthcare Inc,Health Care,TN,860730,75-2497104,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000860730&type=10-K&dateb=&owner=include&count=5
+HD,Home Depot Inc,Consumer Discretionary,GA,354950,95-3261426,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000354950&type=10-K&dateb=&owner=include&count=5
+HES,Hess Corp,Energy,NY,4447,13-4459870,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004447&type=10-K&dateb=&owner=include&count=5
+HIG,Hartford Financial Services,Financials,CT,874766,13-3317783,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874766&type=10-K&dateb=&owner=include&count=5
+HII,Huntington Ingalls Industries,Industrials,VA,1501585,90-0607005,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001501585&type=10-K&dateb=&owner=include&count=5
+HLT,Hilton Worldwide Holdings,Consumer Discretionary,VA,1617988,27-4523935,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001617988&type=10-K&dateb=&owner=include&count=5
+HOLX,Hologic Inc,Health Care,MA,859737,04-2597628,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000859737&type=10-K&dateb=&owner=include&count=5
+HON,Honeywell International,Industrials,NC,773840,22-2640650,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000773840&type=10-K&dateb=&owner=include&count=5
+HPE,Hewlett Packard Enterprise,Information Technology,CA,1645590,47-3298624,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001645590&type=10-K&dateb=&owner=include&count=5
+HPQ,HP Inc,Information Technology,CA,47217,47-3839426,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000047217&type=10-K&dateb=&owner=include&count=5
+HRL,Hormel Foods Corp,Consumer Staples,MN,48102,41-0319970,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000048102&type=10-K&dateb=&owner=include&count=5
+HSIC,Henry Schein Inc,Health Care,NY,1000228,11-3136595,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001000228&type=10-K&dateb=&owner=include&count=5
+HST,Host Hotels & Resorts,Real Estate,MD,1063344,53-0085950,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001063344&type=10-K&dateb=&owner=include&count=5
+HSY,Hershey Co,Consumer Staples,PA,47111,23-0691590,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000047111&type=10-K&dateb=&owner=include&count=5
+HUBB,Hubbell Inc,Industrials,CT,48898,06-0397030,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000048898&type=10-K&dateb=&owner=include&count=5
+HUM,Humana Inc,Health Care,KY,49071,61-0647538,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049071&type=10-K&dateb=&owner=include&count=5
+HWM,Howmet Aerospace Inc,Industrials,PA,4281,25-0340820,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004281&type=10-K&dateb=&owner=include&count=5
+IBM,IBM Corp,Information Technology,NY,51143,13-0871985,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000051143&type=10-K&dateb=&owner=include&count=5
+ICE,Intercontinental Exchange,Financials,GA,1174922,58-2663954,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001174922&type=10-K&dateb=&owner=include&count=5
+IDXX,Idexx Laboratories,Health Care,ME,874716,01-0393760,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000874716&type=10-K&dateb=&owner=include&count=5
+IEX,IDEX Corp,Industrials,IL,832101,36-3555336,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000832101&type=10-K&dateb=&owner=include&count=5
+IFF,International Flavors & Fragrances,Materials,NY,51253,13-1432060,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000051253&type=10-K&dateb=&owner=include&count=5
+INCY,Incyte Corp,Health Care,DE,879169,23-2705690,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879169&type=10-K&dateb=&owner=include&count=5
+INTC,Intel Corp,Information Technology,CA,50863,94-1672743,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000050863&type=10-K&dateb=&owner=include&count=5
+INVH,Invitation Homes Inc,Real Estate,TX,1687229,81-1481407,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001687229&type=10-K&dateb=&owner=include&count=5
+IP,International Paper Co,Materials,TN,49826,13-0872805,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049826&type=10-K&dateb=&owner=include&count=5
+IPG,Interpublic Group,Communication Services,NY,397187,13-4947667,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000397187&type=10-K&dateb=&owner=include&count=5
+IQV,IQVIA Holdings,Health Care,CT,1478930,22-1298903,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001478930&type=10-K&dateb=&owner=include&count=5
+IR,Ingersoll Rand Inc,Industrials,NC,50485,86-1260334,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000050485&type=10-K&dateb=&owner=include&count=5
+IRM,Iron Mountain Inc,Real Estate,MA,1020569,23-2958609,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001020569&type=10-K&dateb=&owner=include&count=5
+ISRG,Intuitive Surgical Inc,Health Care,CA,1035267,77-0416458,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035267&type=10-K&dateb=&owner=include&count=5
+IT,Gartner Inc,Information Technology,CT,749251,04-1325465,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000749251&type=10-K&dateb=&owner=include&count=5
+ITW,Illinois Tool Works,Industrials,IL,49826,36-1258310,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000049826&type=10-K&dateb=&owner=include&count=5
+IVZ,Invesco Ltd,Financials,Georgia (country),914208,98-0557567,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000914208&type=10-K&dateb=&owner=include&count=5
+J,Jacobs Solutions Inc,Industrials,TX,52827,95-4081636,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000052827&type=10-K&dateb=&owner=include&count=5
+JBHT,J.B. Hunt Transport Services,Industrials,AR,728535,71-0335030,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000728535&type=10-K&dateb=&owner=include&count=5
+JBL,Jabil Inc,Information Technology,FL,898293,38-1886260,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000898293&type=10-K&dateb=&owner=include&count=5
+JCI,Johnson Controls International,Industrials,Ireland,833444,98-0698648,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000833444&type=10-K&dateb=&owner=include&count=5
+JKHY,Jack Henry & Associates,Information Technology,MO,896429,43-1128385,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000896429&type=10-K&dateb=&owner=include&count=5
+JNJ,Johnson & Johnson,Health Care,NJ,200406,22-1024240,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000200406&type=10-K&dateb=&owner=include&count=5
+JNPR,Juniper Networks,Information Technology,CA,1043604,94-3216783,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001043604&type=10-K&dateb=&owner=include&count=5
+JPM,JPMorgan Chase & Co,Financials,NY,19617,13-2624428,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000019617&type=10-K&dateb=&owner=include&count=5
+K,Kellanova,Consumer Staples,MI,55529,38-0710690,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000055529&type=10-K&dateb=&owner=include&count=5
+KDP,Keurig Dr Pepper Inc,Consumer Staples,TX,1418135,98-1032833,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001418135&type=10-K&dateb=&owner=include&count=5
+KEY,KeyCorp,Financials,OH,91576,34-6542451,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000091576&type=10-K&dateb=&owner=include&count=5
+KEYS,Keysight Technologies,Information Technology,CA,1601712,47-3544304,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001601712&type=10-K&dateb=&owner=include&count=5
+KHC,Kraft Heinz Co,Consumer Staples,PA,1637459,46-2078182,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001637459&type=10-K&dateb=&owner=include&count=5
+KIM,Kimco Realty Corp,Real Estate,MD,879585,23-2777218,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000879585&type=10-K&dateb=&owner=include&count=5
+KKR,KKR & Co Inc,Financials,NY,1411579,26-1168325,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001411579&type=10-K&dateb=&owner=include&count=5
+KLAC,KLA Corp,Information Technology,CA,319201,04-2564921,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000319201&type=10-K&dateb=&owner=include&count=5
+KMB,Kimberly-Clark Corp,Consumer Staples,TX,55607,39-0274600,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000055607&type=10-K&dateb=&owner=include&count=5
+KMI,Kinder Morgan Inc,Energy,TX,1110805,20-1450270,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001110805&type=10-K&dateb=&owner=include&count=5
+KMX,CarMax Inc,Consumer Discretionary,VA,1170010,54-1821055,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001170010&type=10-K&dateb=&owner=include&count=5
+KO,Coca-Cola Co,Consumer Staples,GA,21344,58-0628465,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021344&type=10-K&dateb=&owner=include&count=5
+KR,Kroger Co,Consumer Staples,OH,56873,31-1679629,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000056873&type=10-K&dateb=&owner=include&count=5
+KVUE,Kenvue Inc,Consumer Staples,NJ,1910139,92-3931075,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001910139&type=10-K&dateb=&owner=include&count=5
+L,Loews Corp,Financials,NY,60714,13-2646060,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000060714&type=10-K&dateb=&owner=include&count=5
+LDOS,Leidos Holdings Inc,Information Technology,VA,1336920,20-3211059,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001336920&type=10-K&dateb=&owner=include&count=5
+LEN,Lennar Corp,Consumer Discretionary,FL,60667,95-4337490,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000060667&type=10-K&dateb=&owner=include&count=5
+LH,Laboratory Corp of America,Health Care,NC,920148,13-3757370,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000920148&type=10-K&dateb=&owner=include&count=5
+LHX,L3Harris Technologies,Industrials,FL,202058,34-0276440,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000202058&type=10-K&dateb=&owner=include&count=5
+LIN,Linde plc,Materials,Ireland,1707092,98-1328617,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001707092&type=10-K&dateb=&owner=include&count=5
+LKQ,LKQ Corp,Consumer Discretionary,IL,1065696,36-4215970,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001065696&type=10-K&dateb=&owner=include&count=5
+LLY,Eli Lilly and Co,Health Care,IN,59478,35-0470950,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000059478&type=10-K&dateb=&owner=include&count=5
+LMT,Lockheed Martin Corp,Industrials,MD,936468,52-1893632,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000936468&type=10-K&dateb=&owner=include&count=5
+LNT,Alliant Energy Corp,Utilities,WI,52485,39-1380265,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000052485&type=10-K&dateb=&owner=include&count=5
+LOW,Lowe's Companies Inc,Consumer Discretionary,NC,60667,56-0578072,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000060667&type=10-K&dateb=&owner=include&count=5
+LRCX,Lam Research Corp,Information Technology,CA,707549,94-2629401,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000707549&type=10-K&dateb=&owner=include&count=5
+LULU,lululemon athletica,Consumer Discretionary,Canada,1397187,98-0442851,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001397187&type=10-K&dateb=&owner=include&count=5
+LUV,Southwest Airlines Co,Industrials,TX,92380,74-1563240,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000092380&type=10-K&dateb=&owner=include&count=5
+LVS,Las Vegas Sands Corp,Consumer Discretionary,NV,1300514,04-3544320,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001300514&type=10-K&dateb=&owner=include&count=5
+LW,Lamb Weston Holdings,Consumer Staples,ID,1679428,61-1797415,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679428&type=10-K&dateb=&owner=include&count=5
+LYB,LyondellBasell Industries,Materials,Netherlands,1489393,98-0433060,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001489393&type=10-K&dateb=&owner=include&count=5
+LYV,Live Nation Entertainment,Communication Services,CA,1335258,20-3247759,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001335258&type=10-K&dateb=&owner=include&count=5
+MA,Mastercard Inc,Information Technology,NY,1141391,13-4172551,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001141391&type=10-K&dateb=&owner=include&count=5
+MAA,Mid-America Apartment Communities,Real Estate,TN,912595,62-1641762,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000912595&type=10-K&dateb=&owner=include&count=5
+MAR,Marriott International,Consumer Discretionary,MD,1014473,52-2055918,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001014473&type=10-K&dateb=&owner=include&count=5
+MAS,Masco Corp,Industrials,MI,62234,38-1794485,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000062234&type=10-K&dateb=&owner=include&count=5
+MCD,McDonald's Corp,Consumer Discretionary,IL,63908,36-2361282,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000063908&type=10-K&dateb=&owner=include&count=5
+MCHP,Microchip Technology,Information Technology,AZ,827054,86-0629472,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000827054&type=10-K&dateb=&owner=include&count=5
+MCK,McKesson Corp,Health Care,TX,927653,94-3207296,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000927653&type=10-K&dateb=&owner=include&count=5
+MCO,Moody's Corp,Financials,NY,1059556,13-3998945,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001059556&type=10-K&dateb=&owner=include&count=5
+MDLZ,Mondelez International,Consumer Staples,IL,1103982,36-3083135,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001103982&type=10-K&dateb=&owner=include&count=5
+MDT,Medtronic plc,Health Care,Ireland,1613103,98-1182044,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001613103&type=10-K&dateb=&owner=include&count=5
+MET,MetLife Inc,Financials,NY,1099590,13-4075851,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001099590&type=10-K&dateb=&owner=include&count=5
+META,Meta Platforms Inc,Communication Services,CA,1326801,20-1665019,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001326801&type=10-K&dateb=&owner=include&count=5
+MGM,MGM Resorts International,Consumer Discretionary,NV,789570,88-0215232,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789570&type=10-K&dateb=&owner=include&count=5
+MHK,Mohawk Industries,Consumer Discretionary,GA,851968,52-1604305,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000851968&type=10-K&dateb=&owner=include&count=5
+MKC,McCormick & Co,Consumer Staples,MD,63754,52-0268249,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000063754&type=10-K&dateb=&owner=include&count=5
+MKTX,MarketAxess Holdings,Financials,NY,1278021,20-1482414,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001278021&type=10-K&dateb=&owner=include&count=5
+MLM,Martin Marietta Materials,Materials,NC,916789,56-1848578,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000916789&type=10-K&dateb=&owner=include&count=5
+MMC,Marsh & McLennan Cos,Financials,NY,62234,36-2668272,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000062234&type=10-K&dateb=&owner=include&count=5
+MMM,3M Co,Industrials,MN,66740,41-0417775,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000066740&type=10-K&dateb=&owner=include&count=5
+MNST,Monster Beverage Corp,Consumer Staples,CA,865752,47-1809393,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000865752&type=10-K&dateb=&owner=include&count=5
+MO,Altria Group,Consumer Staples,VA,764180,13-3260245,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000764180&type=10-K&dateb=&owner=include&count=5
+MOH,Molina Healthcare,Health Care,CA,1179929,20-0189726,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001179929&type=10-K&dateb=&owner=include&count=5
+MOS,Mosaic Co,Materials,FL,1285785,20-1026454,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001285785&type=10-K&dateb=&owner=include&count=5
+MPC,Marathon Petroleum Corp,Energy,OH,1510295,27-1284632,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001510295&type=10-K&dateb=&owner=include&count=5
+MPWR,Monolithic Power Systems,Information Technology,CA,1280452,94-3291933,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001280452&type=10-K&dateb=&owner=include&count=5
+MRK,Merck & Co Inc,Health Care,NJ,310158,22-1918501,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000310158&type=10-K&dateb=&owner=include&count=5
+MRNA,Moderna Inc,Health Care,MA,1682852,26-3967918,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001682852&type=10-K&dateb=&owner=include&count=5
+MRO,Marathon Oil Corp,Energy,TX,101778,25-0996816,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000101778&type=10-K&dateb=&owner=include&count=5
+MS,Morgan Stanley,Financials,NY,895421,36-3145972,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895421&type=10-K&dateb=&owner=include&count=5
+MSCI,MSCI Inc,Financials,NY,1408198,13-4038723,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001408198&type=10-K&dateb=&owner=include&count=5
+MSFT,Microsoft Corp,Information Technology,WA,789019,91-1144442,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000789019&type=10-K&dateb=&owner=include&count=5
+MSI,Motorola Solutions Inc,Information Technology,IL,68505,36-4440714,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000068505&type=10-K&dateb=&owner=include&count=5
+MTB,M&T Bank Corp,Financials,NY,36270,16-0968385,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036270&type=10-K&dateb=&owner=include&count=5
+MTCH,Match Group Inc,Communication Services,TX,1575936,26-4278917,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001575936&type=10-K&dateb=&owner=include&count=5
+MTD,Mettler-Toledo International,Health Care,Switzerland,1037646,98-0198130,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001037646&type=10-K&dateb=&owner=include&count=5
+MU,Micron Technology Inc,Information Technology,ID,723125,75-1618004,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723125&type=10-K&dateb=&owner=include&count=5
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,Bermuda,1513761,98-0583150,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001513761&type=10-K&dateb=&owner=include&count=5
+NDAQ,Nasdaq Inc,Financials,NY,1120193,52-1165937,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001120193&type=10-K&dateb=&owner=include&count=5
+NDSN,Nordson Corp,Industrials,OH,73309,34-0590250,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000073309&type=10-K&dateb=&owner=include&count=5
+NEE,NextEra Energy Inc,Utilities,FL,753308,59-2449419,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000753308&type=10-K&dateb=&owner=include&count=5
+NEM,Newmont Corp,Materials,CO,1164180,84-1611629,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001164180&type=10-K&dateb=&owner=include&count=5
+NFLX,Netflix Inc,Communication Services,CA,1065280,77-0467271,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001065280&type=10-K&dateb=&owner=include&count=5
+NI,NiSource Inc,Utilities,IN,1111928,35-2108964,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001111928&type=10-K&dateb=&owner=include&count=5
+NKE,Nike Inc,Consumer Discretionary,OR,320187,93-0584541,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000320187&type=10-K&dateb=&owner=include&count=5
+NOC,Northrop Grumman Corp,Industrials,VA,1133421,80-0640649,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001133421&type=10-K&dateb=&owner=include&count=5
+NOW,ServiceNow Inc,Information Technology,CA,1373715,20-2056195,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001373715&type=10-K&dateb=&owner=include&count=5
+NRG,NRG Energy Inc,Utilities,TX,1013871,41-1724239,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001013871&type=10-K&dateb=&owner=include&count=5
+NSC,Norfolk Southern Corp,Industrials,VA,702165,13-6167838,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000702165&type=10-K&dateb=&owner=include&count=5
+NTAP,NetApp Inc,Information Technology,CA,1099590,77-0307520,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001099590&type=10-K&dateb=&owner=include&count=5
+NTRS,Northern Trust Corp,Financials,IL,73124,36-2723087,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000073124&type=10-K&dateb=&owner=include&count=5
+NUE,Nucor Corp,Materials,NC,73309,13-6917354,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000073309&type=10-K&dateb=&owner=include&count=5
+NVDA,Nvidia Corp,Information Technology,CA,1045810,94-1662280,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-K&dateb=&owner=include&count=5
+NVR,NVR Inc,Consumer Discretionary,VA,708819,54-1394360,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000708819&type=10-K&dateb=&owner=include&count=5
+NWS,News Corp (B),Communication Services,NY,1564709,46-2950970,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001564709&type=10-K&dateb=&owner=include&count=5
+NWSA,News Corp (A),Communication Services,NY,1564709,46-2950970,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001564709&type=10-K&dateb=&owner=include&count=5
+NXPI,NXP Semiconductors,Information Technology,Netherlands,1413159,98-0790174,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001413159&type=10-K&dateb=&owner=include&count=5
+O,Realty Income Corp,Real Estate,MD,726854,33-0580389,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000726854&type=10-K&dateb=&owner=include&count=5
+OC,Owens Corning,Industrials,OH,1370946,43-2109021,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001370946&type=10-K&dateb=&owner=include&count=5
+ODFL,Old Dominion Freight Line,Industrials,VA,878927,56-1561499,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000878927&type=10-K&dateb=&owner=include&count=5
+OKE,ONEOK Inc,Energy,OK,74303,73-0640297,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000074303&type=10-K&dateb=&owner=include&count=5
+OMC,Omnicom Group,Communication Services,NY,29989,13-1514814,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000029989&type=10-K&dateb=&owner=include&count=5
+ON,ON Semiconductor Corp,Information Technology,AZ,863990,43-1446320,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000863990&type=10-K&dateb=&owner=include&count=5
+ORCL,Oracle Corp,Information Technology,TX,1341439,54-2185193,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=10-K&dateb=&owner=include&count=5
+ORLY,O'Reilly Automotive,Consumer Discretionary,MO,898173,43-1194604,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000898173&type=10-K&dateb=&owner=include&count=5
+OTIS,Otis Worldwide Corp,Industrials,CT,1781335,84-3111668,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001781335&type=10-K&dateb=&owner=include&count=5
+OXY,Occidental Petroleum Corp,Energy,TX,797468,95-4035997,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000797468&type=10-K&dateb=&owner=include&count=5
+PANW,Palo Alto Networks,Information Technology,CA,1327567,27-0351927,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001327567&type=10-K&dateb=&owner=include&count=5
+PARA,Paramount Global,Communication Services,NY,813828,04-2949533,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000813828&type=10-K&dateb=&owner=include&count=5
+PAYC,Paycom Software Inc,Information Technology,OK,1590714,80-0957485,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001590714&type=10-K&dateb=&owner=include&count=5
+PAYX,Paychex Inc,Information Technology,NY,723254,16-1124166,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000723254&type=10-K&dateb=&owner=include&count=5
+PCAR,Paccar Inc,Industrials,WA,75362,91-0351110,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000075362&type=10-K&dateb=&owner=include&count=5
+PCG,PG&E Corp,Utilities,CA,1004440,94-3234914,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001004440&type=10-K&dateb=&owner=include&count=5
+PEG,Public Service Enterprise Group,Utilities,NJ,81033,22-1212770,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000081033&type=10-K&dateb=&owner=include&count=5
+PEP,PepsiCo Inc,Consumer Staples,NY,77476,13-4923960,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000077476&type=10-K&dateb=&owner=include&count=5
+PFE,Pfizer Inc,Health Care,NY,78003,13-3405062,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000078003&type=10-K&dateb=&owner=include&count=5
+PFG,Principal Financial Group,Financials,IA,1126328,42-1520346,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001126328&type=10-K&dateb=&owner=include&count=5
+PG,Procter & Gamble Co,Consumer Staples,OH,80424,31-0411980,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080424&type=10-K&dateb=&owner=include&count=5
+PGR,Progressive Corp,Financials,OH,80661,34-0963169,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080661&type=10-K&dateb=&owner=include&count=5
+PH,Parker-Hannifin Corp,Industrials,OH,76334,34-0451060,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000076334&type=10-K&dateb=&owner=include&count=5
+PHM,PulteGroup Inc,Consumer Discretionary,GA,822818,38-2766606,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000822818&type=10-K&dateb=&owner=include&count=5
+PKG,Packaging Corp of America,Materials,IL,75829,36-4277050,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000075829&type=10-K&dateb=&owner=include&count=5
+PLD,Prologis Inc,Real Estate,CA,1045609,94-3285362,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045609&type=10-K&dateb=&owner=include&count=5
+PLTR,Palantir Technologies,Information Technology,CO,1321655,68-0572356,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001321655&type=10-K&dateb=&owner=include&count=5
+PM,Philip Morris International,Consumer Staples,VA,1413159,98-0638022,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001413159&type=10-K&dateb=&owner=include&count=5
+PNC,PNC Financial Services Group,Financials,PA,713676,25-1435979,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000713676&type=10-K&dateb=&owner=include&count=5
+PNR,Pentair plc,Industrials,UK,77360,98-1141328,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000077360&type=10-K&dateb=&owner=include&count=5
+PNW,Pinnacle West Capital,Utilities,AZ,7286,86-0512431,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000007286&type=10-K&dateb=&owner=include&count=5
+PODD,Insulet Corp,Health Care,MA,1145986,04-3514997,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001145986&type=10-K&dateb=&owner=include&count=5
+POOL,Pool Corp,Consumer Discretionary,LA,945841,36-3943363,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000945841&type=10-K&dateb=&owner=include&count=5
+PPG,PPG Industries Inc,Materials,PA,79879,25-0730780,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000079879&type=10-K&dateb=&owner=include&count=5
+PPL,PPL Corp,Utilities,PA,80424,23-2758192,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000080424&type=10-K&dateb=&owner=include&count=5
+PRU,Prudential Financial Inc,Financials,NJ,1137774,22-3703799,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001137774&type=10-K&dateb=&owner=include&count=5
+PSA,Public Storage,Real Estate,CA,1393311,95-6897237,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001393311&type=10-K&dateb=&owner=include&count=5
+PSX,Phillips 66,Energy,TX,1534992,45-3188380,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001534992&type=10-K&dateb=&owner=include&count=5
+PTC,PTC Inc,Information Technology,MA,857005,04-2958612,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000857005&type=10-K&dateb=&owner=include&count=5
+PWR,Quanta Services Inc,Industrials,TX,1050606,74-2851603,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001050606&type=10-K&dateb=&owner=include&count=5
+PYPL,PayPal Holdings Inc,Information Technology,CA,1633917,47-2591864,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001633917&type=10-K&dateb=&owner=include&count=5
+QCOM,Qualcomm Inc,Information Technology,CA,804328,95-3685934,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000804328&type=10-K&dateb=&owner=include&count=5
+QRVO,Qorvo Inc,Information Technology,NC,1604778,46-5108725,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001604778&type=10-K&dateb=&owner=include&count=5
+RCL,Royal Caribbean Group,Consumer Discretionary,FL,884887,25-1470093,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000884887&type=10-K&dateb=&owner=include&count=5
+REG,Regency Centers Corp,Real Estate,FL,910606,59-3157093,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000910606&type=10-K&dateb=&owner=include&count=5
+REGN,Regeneron Pharmaceuticals,Health Care,NY,872589,13-3444607,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000872589&type=10-K&dateb=&owner=include&count=5
+RF,Regions Financial Corp,Financials,AL,1281761,63-0589368,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001281761&type=10-K&dateb=&owner=include&count=5
+RJF,Raymond James Financial,Financials,FL,720005,59-1517485,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000720005&type=10-K&dateb=&owner=include&count=5
+RMD,ResMed Inc,Health Care,CA,943819,98-0152841,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000943819&type=10-K&dateb=&owner=include&count=5
+ROK,Rockwell Automation,Industrials,WI,1024478,25-1797617,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001024478&type=10-K&dateb=&owner=include&count=5
+ROL,Rollins Inc,Industrials,GA,85408,51-0068479,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000085408&type=10-K&dateb=&owner=include&count=5
+ROP,Roper Technologies Inc,Industrials,FL,882184,51-0417929,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000882184&type=10-K&dateb=&owner=include&count=5
+ROST,Ross Stores Inc,Consumer Discretionary,CA,745732,94-1695993,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000745732&type=10-K&dateb=&owner=include&count=5
+RSG,Republic Services Inc,Industrials,AZ,1060349,65-0716904,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001060349&type=10-K&dateb=&owner=include&count=5
+RTX,RTX Corp,Industrials,CT,101829,06-1445853,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000101829&type=10-K&dateb=&owner=include&count=5
+RVTY,Revvity Inc,Health Care,MA,31791,04-2052042,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000031791&type=10-K&dateb=&owner=include&count=5
+SBAC,SBA Communications Corp,Real Estate,FL,1034669,65-0716313,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001034669&type=10-K&dateb=&owner=include&count=5
+SBUX,Starbucks Corp,Consumer Discretionary,WA,829224,91-1399916,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000829224&type=10-K&dateb=&owner=include&count=5
+SCHW,Charles Schwab Corp,Financials,TX,316888,94-1695455,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000316888&type=10-K&dateb=&owner=include&count=5
+SHW,Sherwin-Williams Co,Materials,OH,89089,34-0526850,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000089089&type=10-K&dateb=&owner=include&count=5
+SLB,SLB (Schlumberger),Energy,TX,87347,74-2202432,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000087347&type=10-K&dateb=&owner=include&count=5
+SMCI,Super Micro Computer,Information Technology,CA,1375365,77-0353939,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001375365&type=10-K&dateb=&owner=include&count=5
+SNA,Snap-on Inc,Industrials,WI,91440,39-0625085,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000091440&type=10-K&dateb=&owner=include&count=5
+SNPS,Synopsys Inc,Information Technology,CA,883241,56-1236236,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000883241&type=10-K&dateb=&owner=include&count=5
+SO,Southern Co,Utilities,GA,92122,58-2449679,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000092122&type=10-K&dateb=&owner=include&count=5
+SOLV,Solventum Corp,Health Care,MN,1972514,92-3501783,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001972514&type=10-K&dateb=&owner=include&count=5
+SPG,Simon Property Group,Real Estate,IN,1063761,13-6901088,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001063761&type=10-K&dateb=&owner=include&count=5
+SPGI,S&P Global Inc,Financials,NY,64040,13-1026995,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000064040&type=10-K&dateb=&owner=include&count=5
+SRE,Sempra,Utilities,CA,1032975,33-0732627,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001032975&type=10-K&dateb=&owner=include&count=5
+STE,Steris plc,Health Care,Ireland,1468327,98-0694101,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001468327&type=10-K&dateb=&owner=include&count=5
+STLD,Steel Dynamics Inc,Materials,IN,513156,35-1837959,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000513156&type=10-K&dateb=&owner=include&count=5
+STT,State Street Corp,Financials,MA,93751,04-2456637,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000093751&type=10-K&dateb=&owner=include&count=5
+STX,Seagate Technology Holdings,Information Technology,Ireland,1137789,98-0543014,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001137789&type=10-K&dateb=&owner=include&count=5
+STZ,Constellation Brands,Consumer Staples,NY,16918,16-0716709,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000016918&type=10-K&dateb=&owner=include&count=5
+SWK,Stanley Black & Decker,Industrials,CT,93556,06-0548860,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000093556&type=10-K&dateb=&owner=include&count=5
+SWKS,Skyworks Solutions Inc,Information Technology,CA,4127,04-2302115,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000004127&type=10-K&dateb=&owner=include&count=5
+SYF,Synchrony Financial,Financials,CT,1601712,51-0483422,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001601712&type=10-K&dateb=&owner=include&count=5
+SYK,Stryker Corp,Health Care,MI,310764,38-1239739,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000310764&type=10-K&dateb=&owner=include&count=5
+SYY,Sysco Corp,Consumer Staples,TX,86312,74-1648137,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000086312&type=10-K&dateb=&owner=include&count=5
+T,AT&T Inc,Communication Services,TX,732717,43-1301883,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000732717&type=10-K&dateb=&owner=include&count=5
+TAP,Molson Coors Beverage,Consumer Staples,CO,785786,32-0581051,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000785786&type=10-K&dateb=&owner=include&count=5
+TDG,TransDigm Group,Industrials,OH,1260221,41-2101406,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001260221&type=10-K&dateb=&owner=include&count=5
+TDY,Teledyne Technologies,Industrials,CA,1141580,25-1751152,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001141580&type=10-K&dateb=&owner=include&count=5
+TECH,Bio-Techne Corp,Health Care,MN,842162,41-1427239,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000842162&type=10-K&dateb=&owner=include&count=5
+TEL,TE Connectivity plc,Information Technology,Switzerland,1385157,98-0518048,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001385157&type=10-K&dateb=&owner=include&count=5
+TER,Teradyne Inc,Information Technology,MA,97210,04-2272148,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097210&type=10-K&dateb=&owner=include&count=5
+TFC,Truist Financial Corp,Financials,NC,92122,56-0939887,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000092122&type=10-K&dateb=&owner=include&count=5
+TFX,Teleflex Inc,Health Care,PA,96793,23-1147939,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000096793&type=10-K&dateb=&owner=include&count=5
+TGT,Target Corp,Consumer Discretionary,MN,27419,41-0215170,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000027419&type=10-K&dateb=&owner=include&count=5
+TJX,TJX Companies Inc,Consumer Discretionary,MA,109198,04-2207613,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000109198&type=10-K&dateb=&owner=include&count=5
+TMO,Thermo Fisher Scientific,Health Care,MA,97745,04-2209807,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097745&type=10-K&dateb=&owner=include&count=5
+TMUS,T-Mobile US Inc,Communication Services,WA,1287653,20-4706640,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001287653&type=10-K&dateb=&owner=include&count=5
+TRMB,Trimble Inc,Information Technology,CA,86312,94-2802192,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000086312&type=10-K&dateb=&owner=include&count=5
+TRV,Travelers Companies Inc,Financials,NY,86312,36-2413678,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000086312&type=10-K&dateb=&owner=include&count=5
+TSCO,Tractor Supply Co,Consumer Discretionary,TN,916365,36-3885262,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000916365&type=10-K&dateb=&owner=include&count=5
+TSLA,Tesla Inc,Consumer Discretionary,TX,1318605,91-2197729,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318605&type=10-K&dateb=&owner=include&count=5
+TSN,Tyson Foods Inc,Consumer Staples,AR,100493,71-0225165,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100493&type=10-K&dateb=&owner=include&count=5
+TT,Trane Technologies plc,Industrials,Ireland,1466258,98-1299944,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001466258&type=10-K&dateb=&owner=include&count=5
+TXN,Texas Instruments Inc,Information Technology,TX,97476,75-0289970,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000097476&type=10-K&dateb=&owner=include&count=5
+TXT,Textron Inc,Industrials,RI,217346,05-0315468,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000217346&type=10-K&dateb=&owner=include&count=5
+TYL,Tyler Technologies Inc,Information Technology,TX,860731,75-2303920,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000860731&type=10-K&dateb=&owner=include&count=5
+UAL,United Airlines Holdings,Industrials,IL,100517,36-2675207,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100517&type=10-K&dateb=&owner=include&count=5
+UDR,UDR Inc,Real Estate,CO,74260,34-1523079,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000074260&type=10-K&dateb=&owner=include&count=5
+UHS,Universal Health Services,Health Care,PA,352915,23-2155930,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000352915&type=10-K&dateb=&owner=include&count=5
+ULTA,Ulta Beauty Inc,Consumer Discretionary,IL,1403568,38-4022166,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001403568&type=10-K&dateb=&owner=include&count=5
+UNH,UnitedHealth Group Inc,Health Care,MN,731766,36-2739571,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000731766&type=10-K&dateb=&owner=include&count=5
+UNP,Union Pacific Corp,Industrials,NE,100885,13-6400825,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000100885&type=10-K&dateb=&owner=include&count=5
+UPS,United Parcel Service,Industrials,GA,1090727,58-2480149,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001090727&type=10-K&dateb=&owner=include&count=5
+URI,United Rentals Inc,Industrials,CT,1067294,06-1493538,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001067294&type=10-K&dateb=&owner=include&count=5
+USB,U.S. Bancorp,Financials,MN,36104,41-0255900,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000036104&type=10-K&dateb=&owner=include&count=5
+V,Visa Inc,Information Technology,CA,1403161,26-0267673,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001403161&type=10-K&dateb=&owner=include&count=5
+VICI,VICI Properties Inc,Real Estate,NY,1695678,81-4177146,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001695678&type=10-K&dateb=&owner=include&count=5
+VLO,Valero Energy Corp,Energy,TX,1035002,74-1828067,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001035002&type=10-K&dateb=&owner=include&count=5
+VLTO,Veralto Corp,Industrials,MA,1817225,88-1767971,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001817225&type=10-K&dateb=&owner=include&count=5
+VMC,Vulcan Materials Co,Materials,AL,1396033,20-8454996,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001396033&type=10-K&dateb=&owner=include&count=5
+VRSK,Verisk Analytics Inc,Industrials,NJ,1442145,26-2994223,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001442145&type=10-K&dateb=&owner=include&count=5
+VRSN,Verisign Inc,Information Technology,VA,1014473,94-3221585,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001014473&type=10-K&dateb=&owner=include&count=5
+VRTX,Vertex Pharmaceuticals,Health Care,MA,875320,04-3039129,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000875320&type=10-K&dateb=&owner=include&count=5
+VST,Vistra Corp,Utilities,TX,1692819,36-4833255,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001692819&type=10-K&dateb=&owner=include&count=5
+VTR,Ventas Inc,Real Estate,IL,740260,61-1055564,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000740260&type=10-K&dateb=&owner=include&count=5
+VTRS,Viatris Inc,Health Care,PA,1792789,83-4305488,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001792789&type=10-K&dateb=&owner=include&count=5
+VZ,Verizon Communications,Communication Services,NY,732712,23-2259884,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000732712&type=10-K&dateb=&owner=include&count=5
+WAB,Wabtec Corp,Industrials,PA,105634,25-1615902,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000105634&type=10-K&dateb=&owner=include&count=5
+WAT,Waters Corp,Health Care,MA,1000697,04-2993910,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001000697&type=10-K&dateb=&owner=include&count=5
+WBA,Walgreens Boots Alliance,Consumer Staples,IL,1441816,47-1758322,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001441816&type=10-K&dateb=&owner=include&count=5
+WBD,Warner Bros. Discovery,Communication Services,NY,1437107,45-2780674,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001437107&type=10-K&dateb=&owner=include&count=5
+WDC,Western Digital Corp,Information Technology,CA,106040,33-0956711,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000106040&type=10-K&dateb=&owner=include&count=5
+WEC,WEC Energy Group,Utilities,WI,783325,39-1391525,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000783325&type=10-K&dateb=&owner=include&count=5
+WELL,Welltower Inc,Real Estate,OH,766704,34-1096634,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000766704&type=10-K&dateb=&owner=include&count=5
+WFC,Wells Fargo & Co,Financials,CA,72971,41-0449260,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000072971&type=10-K&dateb=&owner=include&count=5
+WM,Waste Management Inc,Industrials,TX,823768,73-1309529,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000823768&type=10-K&dateb=&owner=include&count=5
+WMB,Williams Companies Inc,Energy,OK,107263,73-0569878,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000107263&type=10-K&dateb=&owner=include&count=5
+WMT,Walmart Inc,Consumer Staples,AR,104169,71-0415188,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000104169&type=10-K&dateb=&owner=include&count=5
+WRB,W.R. Berkley Corp,Financials,CT,11544,22-1867290,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000011544&type=10-K&dateb=&owner=include&count=5
+WST,West Pharmaceutical Services,Health Care,PA,105770,23-1210010,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000105770&type=10-K&dateb=&owner=include&count=5
+WTW,Willis Towers Watson,Financials,Ireland,1140536,98-1430662,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001140536&type=10-K&dateb=&owner=include&count=5
+WY,Weyerhaeuser Co,Real Estate,WA,106535,91-0470860,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000106535&type=10-K&dateb=&owner=include&count=5
+WYNN,Wynn Resorts Ltd,Consumer Discretionary,NV,1174922,41-2142319,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001174922&type=10-K&dateb=&owner=include&count=5
+XEL,Xcel Energy Inc,Utilities,MN,81018,31-1034111,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000081018&type=10-K&dateb=&owner=include&count=5
+XOM,Exxon Mobil Corp,Energy,TX,34088,13-2778444,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000034088&type=10-K&dateb=&owner=include&count=5
+XYL,Xylem Inc,Industrials,VA,1524472,46-0327960,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001524472&type=10-K&dateb=&owner=include&count=5
+YUM,Yum! Brands Inc,Consumer Discretionary,KY,1041514,13-3951308,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001041514&type=10-K&dateb=&owner=include&count=5
+ZBH,Zimmer Biomet Holdings,Health Care,IN,1136869,13-4151777,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001136869&type=10-K&dateb=&owner=include&count=5
+ZBRA,Zebra Technologies Corp,Information Technology,IL,877212,36-2517469,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000877212&type=10-K&dateb=&owner=include&count=5
+ZTS,Zoetis Inc,Health Care,NJ,1555280,46-0696167,https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001555280&type=10-K&dateb=&owner=include&count=5

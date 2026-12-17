@@ -1,0 +1,67 @@
+centers:
+  - name: New York City
+    aliases: [NYC, New York, New York-Newark-Jersey City]
+    lat: 40.7128
+    lon: -74.0060
+    default_radius_miles: 50
+    states: [NY, NJ, CT, PA]
+  - name: Los Angeles
+    aliases: [LA, Los Angeles-Long Beach-Anaheim]
+    lat: 34.0522
+    lon: -118.2437
+    default_radius_miles: 50
+    states: [CA]
+  - name: San Diego
+    aliases: [San Diego-Chula Vista-Carlsbad]
+    lat: 32.7157
+    lon: -117.1611
+    default_radius_miles: 35
+    states: [CA]
+  - name: San Francisco
+    aliases: [SF, Bay Area, San Francisco-Oakland-Berkeley]
+    lat: 37.7749
+    lon: -122.4194
+    default_radius_miles: 50
+    states: [CA]
+  - name: Chicago
+    aliases: [Chicago-Naperville-Elgin]
+    lat: 41.8781
+    lon: -87.6298
+    default_radius_miles: 50
+    states: [IL, IN, WI]
+  - name: Dallas
+    aliases: [DFW, Dallas-Fort Worth, Dallas-Fort Worth-Arlington]
+    lat: 32.7767
+    lon: -96.7970
+    default_radius_miles: 50
+    states: [TX]
+  - name: Houston
+    aliases: [Houston-The Woodlands-Sugar Land]
+    lat: 29.7604
+    lon: -95.3698
+    default_radius_miles: 50
+    states: [TX]
+  - name: Miami
+    aliases: [Miami-Fort Lauderdale-West Palm Beach]
+    lat: 25.7617
+    lon: -80.1918
+    default_radius_miles: 50
+    states: [FL]
+  - name: Tampa
+    aliases: [Tampa Bay, Tampa-St. Petersburg-Clearwater, Tampa-St Petersburg-Clearwater]
+    lat: 27.9506
+    lon: -82.4572
+    default_radius_miles: 50
+    states: [FL]
+  - name: Washington DC
+    aliases: [DC, Washington-Arlington-Alexandria]
+    lat: 38.9072
+    lon: -77.0369
+    default_radius_miles: 50
+    states: [DC, VA, MD, WV]
+  - name: Boston
+    aliases: [Boston-Cambridge-Newton]
+    lat: 42.3601
+    lon: -71.0589
+    default_radius_miles: 50
+    states: [MA, NH]
